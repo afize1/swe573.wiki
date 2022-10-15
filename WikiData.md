@@ -1,5 +1,5 @@
 # WikiData
-WikiData is a project that contains edited informations from vikipedia and wikimedia commons, and the other wikis. It can be reached by everyone with free, and it supports multi-language. Moreover, anyone can add new informations or edit the existing, thus it can be said that it is collaborative.
+WikiData is a project that contains edited informations from wikipedia and wikimedia commons, and the other wikis. It can be reached by everyone with free, and it supports multi-language. Moreover, anyone can add new informations or edit the existing, thus it can be said that it is collaborative.
 
 WikiData storage consist of items and each item contains label, definition and lots of nicknames. Also, each item have Douglas Adams prefix and numbers which is unique code of the item. Moreover, items include characteristics with property name and value.
 
