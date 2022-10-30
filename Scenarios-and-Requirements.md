@@ -14,7 +14,7 @@ Merve is a research assistant at Galatasaray University. She needs to preapeare 
 10. The system shall enable to sign up with name, surname, and e-mail adress.
 11. The system shall enable to create and verify the password at sign up stage.
 12. The system shall enable to required fields which are name, surname, e-mail address password and security question and answer.
-13. The system shall enable to take user’s occupation and interests while sign up.
+13. The system shall enable to take user’s occupation while sign up.
 14. The system shall enable to delete post and label by user who add the post.
 15. The system shall provide displaying the user informations and editing them.
 16. The system shall provide editing on shared contents.
@@ -35,7 +35,7 @@ Merve is a research assistant at Galatasaray University. She needs to preapeare 
 
 ## Questions
 * What should be sign up options? For example, signup with google should be one of the signup options?
-* Is it needed two factor verification? Which option shoul be used for verification? email or sms?
+* Is it needed two factor verification? Which option should be used for verification? email or sms?
 * How user should login to the system with username, email or phone number?
 * What should be signup informations? Which of them should be mandatory and optional? Occupation can be beneficial.
 * Should user create interactions with the others subjects? For example, comment, like the post etc.
