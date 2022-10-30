@@ -1,4 +1,4 @@
-# Scenarios
+# The Scenario
 Merve is a research assistant at Galatasaray University. She needs to preapeare some materails for lesssons which she teachs, and she needs to do some research for her thesis at the same time. Moreover, she likes search new recipes and cooking them. The other passion of her is travelling. She spents almost the all summer holiday at different places. She is doing all the explatories different sites. For example, she usually find good articles at the different websites by using google scholar. On the other hand, she finds out good recipies sometimes while surfing the internet, youtube, instagram etc. She keeps liked ones by taking screenshots or saving urls to the notepad. However, she complains that she cannot find related urls or photographs together and cannot organize them. Also, she sometimes forgets why save the screenshot because she cannot add a note on them. She remarks that it would be greate if there is a application to enable to organize the urls and screenshots, make a comment, label the informations and be able to keep private if it is required.
 
 # Requirements
