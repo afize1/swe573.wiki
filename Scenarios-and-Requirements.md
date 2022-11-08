@@ -12,40 +12,56 @@ Merve is a research assistant at Galatasaray University. She needs to preapeare 
 ## Requirements
 
 ### Functional Requirements
-1. The system shall work on all of the web browsers.
-2. The system shall enable to label a post.
-3. The system shall enable to create a new label.
-4. The system shall enable to use existing labels.
-5. The system shall enable to create a new post.
-6. The system shall enable to edit the existing post.
-7. The system shall enable to add more than one label to the post.
-8. The system shall enable to add posts to the main subject.
-9. The system shall enable to log out. 
-10. The system shall enable to sign up with name, surname, and e-mail adress.
-11. The system shall enable to create and verify the password at sign up stage.
-12. The system shall enable to required fields which are name, surname, e-mail address, password and security question and answer.
-13. The system shall have to profile page which user can add occupation, interests etc.
-14. The system shall enable to delete post and label by user who add the post.
-15. The system shall provide displaying the user informations and editing them.
-16. The system shall provide editing on shared contents.
-17. The system shall enable to group informations which are in the same subject.
-18. The system shall enable to link the same kind of the topics when it is willed.
-19. The system shall enable to show popular subjects.
-20. The system shall enable to comment not only user’s own posts but also the other users’s posts.
-21. The system shall enable to direct change password page, when user clicks forgot password field.
-22. The system shall enable to enter and control correctness of the e-mail address, security question and answer, while user is changing the password.
-23. The system shall show error message when e-mail, security question or answer is not correct in the change password page.
-24. The system shall display the subjects and posts created and modified dates, labels, links, and author of the subject in home page.
-25. When user clicks to follow button on the subject, the system shall enable following the willed content.
-26. The system shall enable to add data as text, photograph, audio, pdf, and video.
-27. When user chose public option for the subject, the system shall show the subject’s content everyone.
-28. When user chose private option for the subject, the system shall hide the subject’s content from the other users.
-29. If a user does not fill mandatory fields on sign up process, then the system shall show detailed error message to the user.
-30. If a user does not enter username, email or password correctly, then the system shall display error message.
-31. The system shall display posts which are followed by the user in home page by ordering the post created date descending.
-32. The system shall enable to unfollow the users which are currently following.
+Signup
+1. The system shall enable to sign up with name, surname, and e-mail adress.
+2. The system shall enable to create and verify the password at sign up stage.
+3. The system shall enable to required fields which are name, surname, e-mail address, password and security question and answer.
+4. If a user does not fill mandatory fields on sign up process, then the system shall show detailed error message to the user.
+
+Login
+1. The system shall enable to login with username and password.
+2. The system shall show detailed messages when username or password is incorrect.
+
+Logout
+1. The system shall enable to log out. 
+
+Profile Page
+1. The system shall have to profile page which user can add occupation, interests etc.
+2. The system shall provide displaying the user informations and editing them.
+3. The system shall display both followers and followings.
+
+Forgot Password
+1. The system shall enable to direct change password page, when user clicks forgot password field.
+2. The system shall enable to enter and control correctness of the e-mail address, security question and answer, while user is changing the password.
+3. The system shall show error message when username, security question or answer is not correct in the forgot password page.
+
+Post
+1. The system shall enable to label a post.
+2. The system shall enable to create a new label.
+3. The system shall enable to use existing labels.
+4. The system shall enable to create a new post.
+5. The system shall enable to edit the existing post.
+6. The system shall enable to add more than one label to the post.
+7. The system shall enable to add posts to the main subject.
+8. The system shall enable to delete post and label by user who add the post.
+9. The system shall provide editing on shared contents.
+10. The system shall enable to group informations which are in the same subject.
+11. The system shall enable to link the same kind of the topics when it is willed.
+12. The system shall enable to show popular subjects.
+13. The system shall enable to comment not only user’s own posts but also the other users’s posts.
+14. The system shall enable to add data as text, photograph, audio, pdf, and video.
+15. When user chose public option for the subject, the system shall show the subject’s content everyone.
+16. When user chose private option for the subject, the system shall hide the subject’s content from the other users.
+ 
+Homepage 
+1. The system shall display the posts' which are followed by the user created and modified dates, labels, links, and author of the subject in home page.
+
+Follow Feature
+1. When user clicks to follow button on the subject, the system shall enable following the willed content.
+2. The system shall enable to unfollow the users which are currently following.
 
 ### Non-Functional Requirements
 1. The system shall be written in python with Django.
 2. The system shall keep passwords by encoding in the database. 
 3. The system shall be able to upload each pages less than 1 sec.
+4. The system shall work on all of the web browsers.
