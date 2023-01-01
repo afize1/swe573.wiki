@@ -3,13 +3,8 @@
 Current Week
 URL | Task | Duration | Type Of Work | Status
 -- | -- | -- | -- | --
-https://github.com/afize1/swe573/issues/15 | Design pop-up page to be able to create posts | 2h | Pr-high, Development, frontend | In-progress
-https://github.com/afize1/swe573/issues/16 | Implementation of the create post feature | 3h | Pr-high, Development, backend | In-progress
-
-
-Last Weeks
-URL | Task | Duration | Type Of Work | Status
--- | -- | -- | -- | --
+https://github.com/afize1/swe573/issues/15 | Design pop-up page to be able to create posts | 2h | Pr-high, Development, frontend | Done
+https://github.com/afize1/swe573/issues/16 | Implementation of the create post feature | 3h | Pr-high, Development, backend | Done
 https://github.com/afize1/swe573/issues/1 | Learn details of the git version control system | 4h | Research | Done
 https://github.com/afize1/swe573/issues/2 | Documentation of the research results which is about git version control system | 1h | Documentation | Done
 https://github.com/afize1/swe573/issues/4 | Create scenarios for given project description | 2h | Analysis, Documentation | Done
